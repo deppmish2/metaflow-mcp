@@ -1,0 +1,2 @@
+[console_scripts]
+metaflow-inspector = metaflow_inspector:main

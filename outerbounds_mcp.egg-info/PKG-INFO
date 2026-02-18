@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: outerbounds-mcp
+Version: 0.1.0
+Requires-Python: >=3.12
+Requires-Dist: fastmcp
+Requires-Dist: numpy
+Requires-Dist: outerbounds
+Requires-Dist: pandas
+Requires-Dist: tabulate
+Provides-Extra: dev
+Requires-Dist: ruff; extra == "dev"

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outerbounds-mcp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp",
+    "numpy",
+    "outerbounds",
+    "pandas",
+    "tabulate",
+]
+
+[project.scripts]
+metaflow-inspector = "metaflow_inspector:main"
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+]

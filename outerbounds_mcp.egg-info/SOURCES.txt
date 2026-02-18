@@ -1,0 +1,9 @@
+README.md
+metaflow_inspector.py
+pyproject.toml
+outerbounds_mcp.egg-info/PKG-INFO
+outerbounds_mcp.egg-info/SOURCES.txt
+outerbounds_mcp.egg-info/dependency_links.txt
+outerbounds_mcp.egg-info/entry_points.txt
+outerbounds_mcp.egg-info/requires.txt
+outerbounds_mcp.egg-info/top_level.txt

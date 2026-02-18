@@ -1,0 +1,8 @@
+fastmcp
+numpy
+outerbounds
+pandas
+tabulate
+
+[dev]
+ruff
